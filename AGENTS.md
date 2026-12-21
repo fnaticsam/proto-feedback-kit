@@ -44,7 +44,9 @@ adapters to the shell. Preserve the decided adapter contract in `SPEC.md`.
 Keep `data-kit` hooks stable: tests and automation use them. Preserve related
 `data-id`, `data-status`, `data-n` and `data-scope` attributes when changing markup.
 Check pin geometry, iframe navigation, old version access and read-only behavior
-when touching the shell. Run checks appropriate to the changed behavior.
+when touching the shell.
+
+No routine checks before pushing or merging. Build, lint and security checks run on main after merge. Tests run only on a release check of a frozen candidate, or when you change code whose failure would really hurt.
 
 ## Privacy and documentation
 
